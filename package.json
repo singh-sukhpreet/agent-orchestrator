@@ -1,0 +1,41 @@
+{
+  "name": "agent-orchestrator",
+  "version": "0.1.0",
+  "description": "Multi-agent orchestration for coding tasks: Planner -> Plan Reviewer -> Implementer -> Code Reviewer, with independent-review feedback loops.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "agent-orchestrator": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "config"
+  ],
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "opencode",
+    "agents",
+    "orchestration",
+    "llm",
+    "ai",
+    "multi-agent",
+    "planning"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@opencode-ai/sdk": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}

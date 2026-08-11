@@ -1,0 +1,20 @@
+{
+  "maxPlanIterations": 5,
+  "maxImplementIterations": 5,
+  "planner": {
+    "model": null,
+    "promptFile": null
+  },
+  "planReviewer": {
+    "model": null,
+    "promptFile": null
+  },
+  "implementer": {
+    "model": null,
+    "promptFile": null
+  },
+  "codeReviewer": {
+    "model": null,
+    "promptFile": null
+  }
+}
